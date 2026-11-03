@@ -102,6 +102,7 @@ export default class MenuScene extends Phaser.Scene {
     showItems() {
         const { width, height } = this.scale
         const startY = height / 2 - 90
+        
 
         // Récupère l'inventaire depuis Redux
         const inventory = store.getState().game.inventory ?? []
@@ -116,8 +117,12 @@ export default class MenuScene extends Phaser.Scene {
 
         inventory.forEach((item, i) => {
             const y = startY + i * 40
+
+            const name = i18next.t(`game.items.${item.id}.name`, { defaultValue: item.name })
+            const desc = i18next.t(`game.items.${item.id}.description`, { defaultValue: item.description })
+            
             const row = this.add.text(width / 2 - 180, y,
-                `${item.name}  x${item.quantity}  —  ${item.description}`, {
+                `${name}  x${item.quantity}  —  ${desc}`, {
                 fontSize: '14px', fill: '#ffffff'
             })
             this.contentContainer.add(row)

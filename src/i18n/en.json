@@ -1,7 +1,16 @@
 {
   "home": {
     "title": "The Song of the Void",
-    "start": "Start your adventure"
+    "start": "Start your adventure",
+    "intro": {
+        "heading": "Welcome to Le Chant du Vide",
+        "site": "This website is a complete web application: create an account, manage your profile and options, and follow the game news.",
+        "game": "Le Chant du Vide is a 2D RPG playable directly in your browser, featuring exploration, turn-based combat and dialogues.",
+        "howTo": "How to play?",
+        "step1": "Create an account or log in.",
+        "step2": "From the dashboard, start a new game or resume a save.",
+        "step3": "Move with ZQSD (or WASD), talk to characters with E, open the menu with P."
+    }
   },
 
   "auth": {
@@ -94,6 +103,12 @@
         },
         "inventory": {
             "empty": "Inventory empty."
+        },
+        "items": {
+            "potion": {
+                "name": "Potion",
+                "description": "Restores 50 HP to one character."
+            }
         },
         "save": {
             "slot": "Slot",

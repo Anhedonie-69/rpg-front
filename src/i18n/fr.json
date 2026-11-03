@@ -1,7 +1,16 @@
 {
   "home": {
     "title": "Le Chant du Vide",
-    "start": "Commencer l'aventure"
+    "start": "Commencer l'aventure",
+    "intro": {
+        "heading": "Bienvenue sur Le Chant du Vide",
+        "site": "Ce site est une application web complète : créez un compte, gérez votre profil et vos options, et suivez les actualités du jeu.",
+        "game": "Le Chant du Vide est un RPG 2D jouable directement dans votre navigateur, avec exploration, combats au tour par tour et dialogues.",
+        "howTo": "Comment jouer ?",
+        "step1": "Créez un compte ou connectez-vous.",
+        "step2": "Depuis le tableau de bord, lancez une nouvelle partie ou reprenez une sauvegarde.",
+        "step3": "Déplacez-vous avec ZQSD (ou WASD), parlez aux personnages avec E, ouvrez le menu avec P."
+    }
   },
 
   "auth": {
@@ -94,6 +103,12 @@
         },
         "inventory": {
             "empty": "Inventaire vide."
+        },
+        "items": {
+            "potion": {
+                "name": "Potion",
+                "description": "Restaure 50 HP à un personnage."
+            }
         },
         "save": {
             "slot": "Slot",
