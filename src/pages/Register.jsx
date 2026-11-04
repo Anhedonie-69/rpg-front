@@ -31,8 +31,8 @@ export default function Register() {
       <div className="flex flex-col items-center justify-center mt-20 gap-6">
         
         <div className="flex flex-col gap-4 w-80">
-          <BackButton />
           <h1 className="text-2xl">{t('auth.register')}</h1>
+          <BackButton />
 
           {error && (
             <p className="text-red-400 text-sm">{error}</p>

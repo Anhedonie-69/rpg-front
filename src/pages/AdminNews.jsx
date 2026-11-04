@@ -73,8 +73,8 @@ export default function AdminNews() {
   return (
     <Layout>
       <div className="flex flex-col items-center mt-10 gap-8 px-4">
-        <BackButton maxWidth="max-w-2xl" />
         <h1 className="text-3xl font-bold">{t('news.editNews')}</h1>
+        <BackButton maxWidth="max-w-2xl" />
 
         {/* Formulaire */}
         <div className="bg-gray-800 rounded p-6 w-full max-w-2xl flex flex-col gap-4">

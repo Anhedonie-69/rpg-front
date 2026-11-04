@@ -69,8 +69,8 @@ export default function Profile() {
   return (
     <Layout>
       <div className="flex flex-col items-center mt-10 gap-6 px-4">
-        <BackButton />
         <h1 className="text-3xl font-bold">{t('profile.title')}</h1>
+        <BackButton />
 
         <div className="bg-gray-800 rounded p-6 w-full max-w-lg flex flex-col gap-4">
 

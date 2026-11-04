@@ -66,8 +66,8 @@ export default function SaveSelect() {
     return (
         <Layout>
             <div className="flex flex-col items-center mt-10 gap-6 px-4">
-                <BackButton />
                 <h1 className="text-3xl font-bold">{t('game.saveSelect.title')}</h1>
+                <BackButton />
 
                 <div className="flex flex-col gap-4 w-full max-w-lg">
                     {saves.map(save => (
