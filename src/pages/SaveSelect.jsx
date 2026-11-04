@@ -3,6 +3,7 @@ import { useDispatch } from 'react-redux'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import Layout from '../components/layout/Layout'
+import BackButton from '../components/ui/BackButton'
 import { authFetch } from '../services/auth.service'
 import { loadSave, setHasSave } from '../features/game/gameSlice'
 
@@ -29,7 +30,7 @@ export default function SaveSelect() {
     }
 
     const handleDelete = async (slot) => {
-        if (!window.confirm(`Effacer la sauvegarde du slot ${slot} ?`)) return
+        if (!window.confirm(t('game.saveSelect.confirmDelete', { slot }))) return
 
         try {
             const res = await authFetch(`/api/saves/${slot}`, { method: 'DELETE' })
@@ -57,7 +58,7 @@ export default function SaveSelect() {
     if (loading) return (
         <Layout>
             <div className="flex items-center justify-center mt-20">
-                <p className="text-gray-400">Chargement...</p>
+                <p className="text-gray-400">{t('game.loading')}</p>
             </div>
         </Layout>
     )
@@ -65,7 +66,8 @@ export default function SaveSelect() {
     return (
         <Layout>
             <div className="flex flex-col items-center mt-10 gap-6 px-4">
-                <h1 className="text-3xl font-bold">Sélection de sauvegarde</h1>
+                <BackButton />
+                <h1 className="text-3xl font-bold">{t('game.saveSelect.title')}</h1>
 
                 <div className="flex flex-col gap-4 w-full max-w-lg">
                     {saves.map(save => (
@@ -80,10 +82,10 @@ export default function SaveSelect() {
                             <div className="flex justify-between items-center">
                                 <div>
                                     <p className="font-bold text-yellow-400">
-                                        Slot {save.slot}
+                                        {t('game.saveSelect.slot')} {save.slot}
                                     </p>
                                     {save.empty ? (
-                                        <p className="text-gray-500 text-sm">Vide</p>
+                                        <p className="text-gray-500 text-sm">{t('game.saveSelect.empty')}</p>
                                     ) : (
                                         <>
                                             <p className="text-sm text-gray-300">
@@ -105,13 +107,13 @@ export default function SaveSelect() {
                                             onClick={() => handleLoad(save)}
                                             className="px-4 py-2 bg-blue-600 rounded text-sm"
                                         >
-                                            Charger
+                                            {t('game.saveSelect.load')}
                                         </button>
                                         <button
                                             onClick={() => handleDelete(save.slot)}
                                             className="px-4 py-2 bg-red-700 rounded text-sm"
                                         >
-                                            Effacer
+                                            {t('game.saveSelect.delete')}
                                         </button>
                                     </div>
                                 )}
@@ -119,13 +121,6 @@ export default function SaveSelect() {
                         </div>
                     ))}
                 </div>
-
-                <button
-                    onClick={() => navigate('/dashboard')}
-                    className="text-sm text-gray-400"
-                >
-                    ← Retour
-                </button>
             </div>
         </Layout>
     )

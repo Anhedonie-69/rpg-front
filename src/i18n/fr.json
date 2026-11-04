@@ -28,7 +28,8 @@
     "guest": "Invité",
     "profil": "Profile",
     "logout": "Déconnexion",
-    "loading": "Chargement"
+    "loading": "Chargement",
+    "back": "Retour"
   },
 
   "dashboard": {
@@ -94,6 +95,15 @@
 
   "game": {
     "loading": "Chargement...",
+    "saveSelect": {
+            "title": "Sélection de sauvegarde",
+            "slot": "Slot",
+            "empty": "Vide",
+            "load": "Charger",
+            "delete": "Effacer",
+            "back": "← Retour",
+            "confirmDelete": "Effacer la sauvegarde du slot {{slot}} ?"
+        },
     "menu": {
         "title": "MENU",
         "gold": "Or",
@@ -120,6 +130,7 @@
             "saveBtn": "Sauvegarder",
             "confirmed": "sauvegardé !"
         },
+        
         "close": "Fermer"
     },
     "battle": {

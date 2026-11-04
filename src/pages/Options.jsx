@@ -3,6 +3,7 @@ import { useDispatch } from 'react-redux'
 import { useTranslation } from 'react-i18next'
 import { setOptions } from '../features/user/userSlice'
 import Layout from '../components/layout/Layout'
+import BackButton from '../components/ui/BackButton'
 import { authFetch } from '../services/auth.service'
 
 export default function Options() {
@@ -61,6 +62,7 @@ export default function Options() {
   return (
     <Layout>
       <div className="flex flex-col items-center mt-10 gap-6 px-4">
+        <BackButton />
         <h1 className="text-3xl font-bold">{t('options.title')}</h1>
 
         <div className="bg-gray-800 rounded p-6 w-full max-w-lg flex flex-col gap-6">
@@ -71,6 +73,7 @@ export default function Options() {
           {/* Audio */}
           <div className="flex flex-col gap-4">
             <h2 className="text-lg font-semibold border-b border-gray-600 pb-1">
+              
               {t('options.audio')}
             </h2>
 

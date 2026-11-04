@@ -28,7 +28,8 @@
     "guest": "Guest",
     "profil": "Profil",
     "logout": "Logout",
-    "loading": "Loading"
+    "loading": "Loading",
+    "back": "Back"
   },
 
   "dashboard": {
@@ -94,6 +95,15 @@
 
   "game": {
     "loading": "Loading...",
+    "saveSelect": {
+            "title": "Select a save",
+            "slot": "Slot",
+            "empty": "Empty",
+            "load": "Load",
+            "delete": "Delete",
+            "back": "← Back",
+            "confirmDelete": "Delete the save in slot {{slot}}?"
+        },
     "menu": {
         "title": "MENU",
         "gold": "Gold",
@@ -120,6 +130,7 @@
             "saveBtn": "Save",
             "confirmed": "saved!"
         },
+        
         "close": "Close"
     },
     "battle": {

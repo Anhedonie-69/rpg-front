@@ -1,4 +1,5 @@
 import Layout from '../components/layout/Layout'
+import BackButton from '../components/ui/BackButton'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -28,7 +29,9 @@ export default function Register() {
   return (
     <Layout>
       <div className="flex flex-col items-center justify-center mt-20 gap-6">
+        
         <div className="flex flex-col gap-4 w-80">
+          <BackButton />
           <h1 className="text-2xl">{t('auth.register')}</h1>
 
           {error && (

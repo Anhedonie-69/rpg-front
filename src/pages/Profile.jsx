@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { useTranslation } from 'react-i18next'
 import Layout from '../components/layout/Layout'
+import BackButton from '../components/ui/BackButton'
 import { authFetch } from '../services/auth.service'
 
 const API_URL = 'https://localhost:8000'
@@ -68,6 +69,7 @@ export default function Profile() {
   return (
     <Layout>
       <div className="flex flex-col items-center mt-10 gap-6 px-4">
+        <BackButton />
         <h1 className="text-3xl font-bold">{t('profile.title')}</h1>
 
         <div className="bg-gray-800 rounded p-6 w-full max-w-lg flex flex-col gap-4">

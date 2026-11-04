@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import Layout from '../components/layout/Layout'
+import BackButton from '../components/ui/BackButton'
 import { fetchNews, createNews, updateNews, deleteNews } from '../services/news.service'
 
 const emptyForm = { title: '', content: '', author: '' }
@@ -72,6 +73,7 @@ export default function AdminNews() {
   return (
     <Layout>
       <div className="flex flex-col items-center mt-10 gap-8 px-4">
+        <BackButton maxWidth="max-w-2xl" />
         <h1 className="text-3xl font-bold">{t('news.editNews')}</h1>
 
         {/* Formulaire */}

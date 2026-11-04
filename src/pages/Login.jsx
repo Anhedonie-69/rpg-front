@@ -8,6 +8,7 @@ import { setHasSave } from '../features/game/gameSlice'
 import { authFetch } from '../services/auth.service'
 import { setUser } from '../features/auth/authSlice'
 import Layout from '../components/layout/Layout'
+import BackButton from '../components/ui/BackButton'
 
 export default function Login() {
   const { t } = useTranslation()
@@ -48,6 +49,7 @@ export default function Login() {
     <Layout>
       <div className="flex flex-col items-center justify-center mt-20 gap-6">
         <div className="flex flex-col gap-4 w-80">
+          <BackButton />
           <h1 className="text-2xl">{t('auth.login')}</h1>
 
           {error && (
