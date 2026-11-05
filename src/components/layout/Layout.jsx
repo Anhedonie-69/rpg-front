@@ -12,7 +12,7 @@ export default function Layout({ children }) {
         className="flex-1 text-white"
         style={{
           backgroundImage: "url('/assets/img/Univers.jpg')",
-          backgroundSize: 'contain',
+          backgroundSize: 'cover',
           backgroundRepeat: 'no-repeat',
           backgroundPosition: 'center'
         }}
