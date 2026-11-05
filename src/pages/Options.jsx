@@ -54,7 +54,7 @@ export default function Options() {
   if (loading) return (
     <Layout>
       <div className="flex items-center justify-center mt-20">
-        <p className="text-gray-400">Chargement...</p>
+        <p className="text-gray-400">{t('navigation.loading')}</p>
       </div>
     </Layout>
   )

@@ -58,7 +58,7 @@ export default function SaveSelect() {
     if (loading) return (
         <Layout>
             <div className="flex items-center justify-center mt-20">
-                <p className="text-gray-400">{t('game.loading')}</p>
+                <p className="text-gray-400">{t('navigation.loading')}</p>
             </div>
         </Layout>
     )
