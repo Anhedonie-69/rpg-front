@@ -1,16 +1,30 @@
-# React + Vite
+# RPG en ligne : interface (front-end)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site permettant de créer un compte et de jouer à un RPG 2D au tour par tour dans le navigateur. Projet d’examen du titre professionnel Développeur Web et Web Mobile. L’objectif principal était de construire le site : le jeu lui-même reste peu développé.
 
-Currently, two official plugins are available:
+API : [rpg-back](https://github.com/Anhedonie-69/rpg-back)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Fonctionnalités
 
-## React Compiler
+- Inscription, connexion et routes protégées
+- Profil, options et choix de la sauvegarde
+- Interface en français et en anglais
+- Administration des actualités
+- Jeu intégré avec Phaser
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+React 19, Vite, Redux Toolkit, React Router, Axios, i18next, Tailwind CSS, Phaser
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+Prérequis : Node.js récent et l’API [rpg-back](https://github.com/Anhedonie-69/rpg-back) lancée sur `https://localhost:8000`.
+
+```bash
+git clone https://github.com/Anhedonie-69/rpg-front.git
+cd rpg-front
+npm install
+npm run dev
+```
+
+Ouvrir l’adresse affichée par Vite.
